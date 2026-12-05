@@ -1,0 +1,21 @@
+name: Check
+
+# Builds the Codespaces container and compiles the files inside it.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  devcontainer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: devcontainers/ci@v0.3
+        with:
+          runCmd: |
+            rocq --version
+            command -v vsrocqtop
+            rocq makefile -f _RocqProject -o Makefile
+            make

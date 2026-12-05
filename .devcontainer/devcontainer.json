@@ -1,0 +1,17 @@
+{
+  "name": "Rocq & Roll",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "rocq",
+  "customizations": {
+    "vscode": {
+      "extensions": ["rocq-prover.vsrocq@2.5.0"],
+      "settings": {
+        "vsrocq.path": "/home/rocq/.opam/4.14.2+flambda/bin/vsrocqtop"
+      }
+    },
+    "codespaces": {
+      "openFiles": ["basics.v"]
+    }
+  },
+  "postCreateCommand": "rocq makefile -f _RocqProject -o Makefile && make"
+}
