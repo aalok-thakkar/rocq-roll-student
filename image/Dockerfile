@@ -8,3 +8,5 @@ RUN opam update -y \
 # The image puts opam's binaries on PATH only in login shells; VS Code's
 # server does not start one, so set PATH here.
 ENV PATH=/home/rocq/.opam/4.14.2+flambda/bin:$PATH
+LABEL org.opencontainers.image.source=https://github.com/aalok-thakkar/rocq-roll-student
+LABEL org.opencontainers.image.description="Rocq 9.1.1, stdpp 1.13.0 and the VsRocq language server for Rocq & Roll"

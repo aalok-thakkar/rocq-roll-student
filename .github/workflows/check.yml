@@ -1,17 +1,34 @@
 name: Check
 
-# Builds the Codespaces container and compiles the files inside it.
+# Builds the container image, compiles the files inside it with the
+# Codespaces configuration, and on main publishes the image to GHCR.
+# Codespaces pulls that image, so a codespace starts without compiling.
 on:
   push:
     branches: [main]
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: read
+  packages: write
+
+env:
+  IMAGE: ghcr.io/aalok-thakkar/rocq-roll-student:latest
+
 jobs:
-  devcontainer:
+  image:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/build-push-action@v6
+        with:
+          context: image
+          load: true
+          tags: ${{ env.IMAGE }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
       - uses: devcontainers/ci@v0.3
         with:
           push: never
@@ -20,3 +37,11 @@ jobs:
             command -v vsrocqtop
             rocq makefile -f _RocqProject -o Makefile
             make
+      - if: github.event_name != 'pull_request'
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - if: github.event_name != 'pull_request'
+        run: docker push "$IMAGE"

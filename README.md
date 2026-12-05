@@ -19,7 +19,7 @@ compiles as it is, so you can step through it before solving anything.
 This opens VS Code in your browser with Rocq 9.1.1, stdpp 1.13.0 and the
 VsRocq extension installed. You need a GitHub account; personal accounts
 include a monthly allowance of free Codespaces hours. The first start
-takes a few minutes while the container is built.
+takes a minute or two while the prebuilt image is downloaded.
 
 Once it is open, `basics.v` is shown. Use the VsRocq commands (Alt+Down
 and Alt+Up step forward and back) and watch the goal panel. `induction.v`

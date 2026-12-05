@@ -1,16 +1,20 @@
 {
   "name": "Rocq & Roll",
-  "build": { "dockerfile": "Dockerfile" },
+  "image": "ghcr.io/aalok-thakkar/rocq-roll-student:latest",
   "remoteUser": "rocq",
   "customizations": {
     "vscode": {
-      "extensions": ["rocq-prover.vsrocq@2.5.0"],
+      "extensions": [
+        "rocq-prover.vsrocq@2.5.0"
+      ],
       "settings": {
         "vsrocq.path": "/home/rocq/.opam/4.14.2+flambda/bin/vsrocqtop"
       }
     },
     "codespaces": {
-      "openFiles": ["basics.v"]
+      "openFiles": [
+        "basics.v"
+      ]
     }
   },
   "postCreateCommand": "rocq makefile -f _RocqProject -o Makefile && make"
