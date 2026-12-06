@@ -4,13 +4,13 @@ Exercise files for [Rocq & Roll](https://aalok-thakkar.github.io/rocq-roll.html)
 an introduction to interactive theorem proving in Rocq. The lecture notes
 are at [aalok-thakkar.github.io/rocq-roll.pdf](https://aalok-thakkar.github.io/rocq-roll.pdf).
 
-| Folder      | File          | Topic                                                        |
-| ----------- | ------------- | ------------------------------------------------------------ |
-| `Basics`    | `start.v`     | Using Rocq in the editor; read this first                    |
-| `Lecture-1` | `basics.v`    | Definitions, functions and proofs                            |
-| `Lecture-2` | `induction.v` | Inductive types, recursive functions and proofs by induction |
-| `Lecture-3` | `stlc.v`      | The simply typed lambda calculus                             |
-| `Lecture-4` | `safety.v`    | Progress, preservation and type safety                       |
+| Folder      | Contents                                                     |
+| ----------- | ------------------------------------------------------------ |
+| `Basics`    | `start.v`: using Rocq in the editor; read this first         |
+| `Lecture-1` | Files for Lecture 1, added when the lecture is released      |
+| `Lecture-2` | Files for Lecture 2, added when the lecture is released      |
+| `Lecture-3` | Files for Lecture 3, added when the lecture is released      |
+| `Lecture-4` | Files for Lecture 4, added when the lecture is released      |
 
 Each exercise ends in `Admitted`; replace it with your proof. Every file
 compiles as it is, so you can step through it before solving anything.

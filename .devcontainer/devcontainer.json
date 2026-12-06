@@ -23,7 +23,8 @@
           ".github": true,
           "image": true,
           ".gitignore": true,
-          "_RocqProject": true
+          "_RocqProject": true,
+          "**/.gitkeep": true
         },
         "vsrocq.proof.mode": 1,
         "workbench.secondarySideBar.defaultVisibility": "hidden",
