@@ -2,7 +2,11 @@
 
 (** Read this file before Lecture 1. It covers the editor only: how
     to run Rocq on a file, where its answers appear, and what an
-    exercise looks like. The lectures explain the language. *)
+    exercise looks like. The lectures explain the language.
+
+    If the editor asks "Do you trust the authors of the files in this
+    folder?", choose "Trust Folder & Continue". Rocq does not run
+    until you do, and this file shows as plain text. *)
 
 (* ################################################################# *)
 (** * Stepping Through a File *)

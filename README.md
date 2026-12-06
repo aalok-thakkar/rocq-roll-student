@@ -24,6 +24,11 @@ VsRocq extension installed. You need a GitHub account; personal accounts
 include a monthly allowance of free Codespaces hours. Opening takes a
 few minutes the first time.
 
+VS Code then asks "Do you trust the authors of the files in this
+folder?". Choose **Trust Folder & Continue**; Rocq does not run until you
+do. If you miss the question, click **Restricted Mode** in the status bar
+at the bottom and choose Trust.
+
 When it is ready, `Basics/start.v` is shown. It explains how to step
 through a file and read the goal panel. The file list shows only
 `Basics`, the lecture folders and this README; compiled files and
