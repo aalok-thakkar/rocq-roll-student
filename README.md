@@ -4,10 +4,13 @@ Exercise files for [Rocq & Roll](https://aalok-thakkar.github.io/rocq-roll.html)
 an introduction to interactive theorem proving in Rocq. The lecture notes
 are at [aalok-thakkar.github.io/rocq-roll.pdf](https://aalok-thakkar.github.io/rocq-roll.pdf).
 
-| File          | Lecture | Topic                                                        |
-| ------------- | ------- | ------------------------------------------------------------ |
-| `basics.v`    | 1       | Definitions, functions and proofs                            |
-| `induction.v` | 2       | Inductive types, recursive functions and proofs by induction |
+| Folder      | File          | Topic                                                        |
+| ----------- | ------------- | ------------------------------------------------------------ |
+| `Basics`    | `start.v`     | Using Rocq in the editor; read this first                    |
+| `Lecture-1` | `basics.v`    | Definitions, functions and proofs                            |
+| `Lecture-2` | `induction.v` | Inductive types, recursive functions and proofs by induction |
+| `Lecture-3` | `stlc.v`      | The simply typed lambda calculus                             |
+| `Lecture-4` | `safety.v`    | Progress, preservation and type safety                       |
 
 Each exercise ends in `Admitted`; replace it with your proof. Every file
 compiles as it is, so you can step through it before solving anything.
@@ -18,17 +21,17 @@ compiles as it is, so you can step through it before solving anything.
 
 This opens VS Code in your browser with Rocq 9.1.1, stdpp 1.13.0 and the
 VsRocq extension installed. You need a GitHub account; personal accounts
-include a monthly allowance of free Codespaces hours. The first start
-takes a minute or two while the prebuilt image is downloaded.
+include a monthly allowance of free Codespaces hours. Opening takes a
+few minutes the first time.
 
-Once it is open, `basics.v` is shown. Use the VsRocq commands (Alt+Down
-and Alt+Up step forward and back) and watch the goal panel. `induction.v`
-imports `basics.v`: after you change `basics.v`, run `make` in the
-terminal before stepping through `induction.v`.
+When it is ready, `Basics/start.v` is shown. It explains how to step
+through a file and read the goal panel. The file list shows only
+`Basics`, the lecture folders and this README; compiled files and
+setup files are hidden.
 
 When VsRocq is running, the status bar at the bottom shows
-`vsrocq-language-server 2.5.0, rocq 9.1.1`. If it does not appear, or
-stepping shows no goals, reload the browser page.
+`vsrocq-language-server 2.5.0, rocq 9.1.1`. If it does not appear after
+a few minutes, or stepping shows no goals, reload the browser page.
 
 Stop the codespace when you are done (Codespaces menu, bottom left), so
 that it does not use up your free hours.
@@ -44,4 +47,5 @@ rocq makefile -f _RocqProject -o Makefile
 make
 ```
 
-Open the folder itself in your editor so that it reads `_RocqProject`.
+Open this folder (not a lecture folder) in your editor so that it reads
+`_RocqProject`.

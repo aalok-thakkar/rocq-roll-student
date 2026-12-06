@@ -8,12 +8,28 @@
         "rocq-prover.vsrocq@2.5.0"
       ],
       "settings": {
-        "vsrocq.path": "/home/rocq/.opam/4.14.2+flambda/bin/vsrocqtop"
+        "vsrocq.path": "/home/rocq/.opam/4.14.2+flambda/bin/vsrocqtop",
+        "files.exclude": {
+          "**/*.vo": true,
+          "**/*.vok": true,
+          "**/*.vos": true,
+          "**/*.glob": true,
+          "**/.*.aux": true,
+          "**/.lia.cache": true,
+          "Makefile": true,
+          "Makefile.conf": true,
+          ".Makefile.d": true,
+          ".devcontainer": true,
+          ".github": true,
+          "image": true,
+          ".gitignore": true,
+          "_RocqProject": true
+        }
       }
     },
     "codespaces": {
       "openFiles": [
-        "basics.v"
+        "Basics/start.v"
       ]
     }
   },

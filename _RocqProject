@@ -1,3 +1,11 @@
--Q . RR
-basics.v
-induction.v
+-Q Basics RR
+-Q Lecture-1 RR
+-Q Lecture-2 RR
+-Q Lecture-3 RR
+-Q Lecture-4 RR
+
+Basics/start.v
+Lecture-1/basics.v
+Lecture-2/induction.v
+Lecture-3/stlc.v
+Lecture-4/safety.v
