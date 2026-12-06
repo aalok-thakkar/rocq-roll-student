@@ -12,21 +12,17 @@
 (** * Stepping Through a File *)
 
 (** Rocq reads a file one sentence at a time. A sentence ends with a
-    period. The buttons at the top right of the editor control how far
-    Rocq has read:
+    period. Rocq checks the whole file as you type, and the panel on
+    the right, "Rocq Goals", shows its state at the cursor. To see
+    what Rocq says about a line, click at the end of that line. If a
+    sentence has an error, it is underlined in red, and the error
+    appears under "Messages" in the panel.
 
-    - down arrow: run the next sentence;
-    - up arrow: undo the last sentence;
-    - right arrow: run everything up to the cursor;
-    - double down arrow: run to the end of the file;
-    - double up arrow: go back to the start.
+    The arrow buttons at the top right of the editor move the cursor
+    one sentence forward (down arrow) or back (up arrow). Hover over a
+    button to see its keyboard shortcut.
 
-    Hover over a button to see its keyboard shortcut. The part of the
-    file that Rocq has accepted is shaded green. If a sentence has an
-    error, it is underlined in red, Rocq stops there, and the error
-    appears under "Messages" in the panel on the right.
-
-    Put the cursor on the line below and press the right arrow. *)
+    Click at the end of the line below. *)
 
 Check true.
 (* ==> true : bool *)
@@ -42,8 +38,8 @@ Compute andb true false.
 (** * A First Proof *)
 
 (** A theorem is stated after [Theorem] and proved between [Proof.]
-    and [Qed.]. Step into the proof below one sentence at a time with
-    the down arrow. After [Proof.], the panel shows the _goal_, the
+    and [Qed.]. Click at the end of each line of the proof below in
+    turn. After [Proof.], the panel shows the _goal_, the
     statement still to be proved, below a line. Hypotheses, when there
     are any, appear above the line. The tactic [reflexivity] closes a
     goal whose two sides compute to the same value; the lectures

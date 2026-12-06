@@ -24,7 +24,10 @@
           "image": true,
           ".gitignore": true,
           "_RocqProject": true
-        }
+        },
+        "vsrocq.proof.mode": 1,
+        "workbench.secondarySideBar.defaultVisibility": "hidden",
+        "chat.disableAIFeatures": true
       }
     },
     "codespaces": {

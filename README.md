@@ -29,8 +29,9 @@ folder?". Choose **Trust Folder & Continue**; Rocq does not run until you
 do. If you miss the question, click **Restricted Mode** in the status bar
 at the bottom and choose Trust.
 
-When it is ready, `Basics/start.v` is shown. It explains how to step
-through a file and read the goal panel. The file list shows only
+When it is ready, `Basics/start.v` is shown. Click at the end of a line
+inside a proof: the **Rocq Goals** panel on the right shows the goal at
+that point. `start.v` explains the rest. The file list shows only
 `Basics`, the lecture folders and this README; compiled files and
 setup files are hidden.
 
