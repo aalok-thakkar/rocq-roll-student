@@ -26,6 +26,10 @@ and Alt+Up step forward and back) and watch the goal panel. `induction.v`
 imports `basics.v`: after you change `basics.v`, run `make` in the
 terminal before stepping through `induction.v`.
 
+When VsRocq is running, the status bar at the bottom shows
+`vsrocq-language-server 2.5.0, rocq 9.1.1`. If it does not appear, or
+stepping shows no goals, reload the browser page.
+
 Stop the codespace when you are done (Codespaces menu, bottom left), so
 that it does not use up your free hours.
 
