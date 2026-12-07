@@ -70,9 +70,9 @@ Theorem two_plus_two : 2 + 2 = 4.
 (* ################################################################# *)
 (** * Files That Use Other Files *)
 
-(** Lecture 2 builds on the definitions of Lecture 1, and Lecture 4
-    on those of Lecture 3. Rocq reads the earlier file from a compiled
-    copy. When the codespace starts, every file is compiled once. If
+(** Some files use the definitions of another: [induction.v] uses
+    those of [formulas.v], and the Lecture 4 file those of Lecture 3.
+    Rocq reads the earlier file from a compiled copy. When the codespace starts, every file is compiled once. If
     you change an earlier file, compile again before you step through
     a later one: open a terminal (menu, then Terminal, then New
     Terminal) and type [make].

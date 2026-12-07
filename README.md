@@ -7,8 +7,8 @@ are at [aalok-thakkar.github.io/rocq-roll.pdf](https://aalok-thakkar.github.io/r
 | Folder      | Contents                                                     |
 | ----------- | ------------------------------------------------------------ |
 | `Basics`    | `start.v`: using Rocq in the editor; read this first         |
-| `Lecture-1` | Files for Lecture 1, added when the lecture is released      |
-| `Lecture-2` | Files for Lecture 2, added when the lecture is released      |
+| `Lecture-1` | `basics.v`: definitions, functions and proofs                |
+| `Lecture-2` | `formulas.v`, `induction.v`: propositional logic, induction  |
 | `Lecture-3` | Files for Lecture 3, added when the lecture is released      |
 | `Lecture-4` | Files for Lecture 4, added when the lecture is released      |
 
